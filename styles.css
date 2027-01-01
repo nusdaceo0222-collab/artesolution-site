@@ -860,9 +860,9 @@ p {
 
 .author h3 {
   color: #fff;
-  font-size: 27px;
-  font-weight: 800;
-  letter-spacing: -0.03em;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }
 
 .author .role {
@@ -1971,7 +1971,7 @@ p {
   }
 
   .author h3 {
-    font-size: 23px;
+    font-size: 16px;
   }
 
   .book {
