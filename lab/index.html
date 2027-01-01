@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>공학 시뮬레이터 실습실 | 아르테솔루션</title>
+<meta name="description" content="수업 중 QR 코드로 접속하는 공학 시뮬레이터 실습 페이지입니다. 설치 없이 브라우저에서 바로 실행됩니다.">
+<meta name="theme-color" content="#13233F">
+
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-48.png">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon-64.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body class="lab-body">
+<a class="skip-link" href="#main">본문으로 바로 가기</a>
+
+<header class="lab-header">
+  <div class="container">
+    <div class="brand">
+      <img src="../assets/logo-horizontal-color.svg" width="185" height="34" alt="ARTE SOLUTION 아르테솔루션">
+    </div>
+    <span class="lab-badge">실습실</span>
+  </div>
+</header>
+
+<main class="lab-main" id="main">
+  <div class="container">
+
+    <section class="lab-hero">
+      <span class="lab-kicker">수업 실습 허브</span>
+      <h1>공학 시뮬레이터 실습실</h1>
+      <p>수업 중 QR 코드로 접속하는 실습 전용 페이지입니다. 설치 없이 브라우저에서 바로 실행되며, 오늘 실습할 시뮬레이터를 여기에서 열 수 있습니다.</p>
+      <div class="hero-actions">
+        <a class="btn btn--primary" href="simulators/wiper-4bar.html">
+          와이퍼 시뮬레이터 열기
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="#steps">실습 순서 보기</a>
+      </div>
+      <div class="hero-note">
+        <span>휴대폰 · 태블릿 · 노트북에서 열립니다</span>
+        <span>가로 화면을 권장합니다</span>
+      </div>
+    </section>
+
+    <section class="lab-section" id="simulators">
+      <h2>실습 시뮬레이터</h2>
+      <p class="lead">수업에서 쓰는 시뮬레이터입니다. 카드를 누르면 바로 실행됩니다.</p>
+
+      <article class="sim-card">
+        <div class="sim-card-body">
+          <div class="sim-tags">
+            <span class="chip">기구학</span>
+            <span class="chip">4절 링크</span>
+            <span class="chip chip--green">평면 링크 기구</span>
+          </div>
+          <h3>자동차 와이퍼 4절 링크 시뮬레이터</h3>
+          <p class="desc">모터 크랭크-로커 단 → 평행사변형 단. 두 와이퍼 날의 각도와 전달각을 실시간으로 본다.</p>
+          <ul class="sim-points">
+            <li>보기 모드 — 순수 기구도 / 앞유리 뷰 / 빗길 시연</li>
+            <li>모터 각도와 속도 조절, 링크 길이 4개(프레임·왼쪽 팔·커플러·오른쪽 팔) 조절</li>
+            <li>왼쪽 날·오른쪽 날의 각도, 각도차, 전달각, 그라쇼프 판정 표시</li>
+            <li>궤적(쓸기 영역) 표시와 치수·번호 표시 켜고 끄기</li>
+          </ul>
+          <a class="btn btn--primary" href="simulators/wiper-4bar.html">
+            시뮬레이터 열기
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </a>
+        </div>
+        <div class="sim-card-media">
+          <a href="simulators/wiper-4bar.html" aria-label="자동차 와이퍼 4절 링크 시뮬레이터 열기">
+            <img src="../assets/sim-wiper-preview.jpg" width="1280" height="800" alt="자동차 와이퍼 4절 링크 시뮬레이터 실행 화면">
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <section class="lab-section" id="steps">
+      <h2>실습 순서</h2>
+      <ol class="steps">
+        <li>
+          <h3>보기 모드를 고릅니다</h3>
+          <p>‘순수 기구도’로 링크 구조를 살펴보고, ‘앞유리 뷰’와 ‘빗길 시연’으로 실제 와이퍼의 움직임을 봅니다.</p>
+        </li>
+        <li>
+          <h3>값을 바꿔 봅니다</h3>
+          <p>모터 각도와 속도를 움직이고, 프레임·왼쪽 팔·커플러·오른쪽 팔 길이를 바꾸며 달라지는 모습을 관찰합니다.</p>
+        </li>
+        <li>
+          <h3>결과를 기록합니다</h3>
+          <p>왼쪽 날·오른쪽 날의 각도, 각도차, 전달각을 확인하고 관찰한 내용을 노트에 정리합니다.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="lab-section" id="ready">
+      <h2>실습 준비</h2>
+      <div class="tips">
+        <article class="tip">
+          <span class="tip-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 18.5h4"/></svg>
+          </span>
+          <h3>가로 화면 권장</h3>
+          <p>휴대폰은 가로로 돌리면 그래프와 조절 패널이 한눈에 들어옵니다.</p>
+        </article>
+        <article class="tip">
+          <span class="tip-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>
+          </span>
+          <h3>설치 없음</h3>
+          <p>브라우저만 있으면 바로 실행됩니다. 따로 앱을 설치하지 않아도 됩니다.</p>
+        </article>
+        <article class="tip">
+          <span class="tip-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 20.5l1.6-4.8A8.4 8.4 0 1 1 21 11.5Z"/></svg>
+          </span>
+          <h3>질문은 수업 시간에</h3>
+          <p>실습 중 막히는 부분은 수업 시간에 바로 질문해 주세요.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="lab-section">
+      <div class="lab-coming">
+        <div>
+          <h3>다음 실습</h3>
+          <p>다른 과목의 시뮬레이터도 이 페이지에 차례로 추가됩니다.</p>
+        </div>
+        <span class="chip chip--line">업데이트 예정</span>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="lab-footer">
+  <div class="container">
+    <span><strong>공학 시뮬레이터 실습실</strong> · 담당 교수 강경주</span>
+    <span>© 2027 ARTE SOLUTION</span>
+  </div>
+</footer>
+
+</body>
+</html>
